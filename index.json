@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-09T00:00:00Z",
+  "updatedAt": "2026-11-30T00:00:00Z",
   "packs": [
     {
       "gameId": "endfield",
@@ -8,6 +8,15 @@
       "shortName": "EF",
       "importer": "EFMI",
       "versions": [
+        {
+          "packVersion": "2026.11.30",
+          "packSchemaVersion": 1,
+          "minAppVersion": "0.1.0",
+          "url": "https://github.com/dotStray/endfield-preset/releases/download/2026.11.30/endfield-2026.11.30.zip",
+          "sha256": "18213963d5700ec97a87ee994bda69b9fd69ddac9506b24ba32eaa3394a255e8",
+          "sizeBytes": 860341,
+          "changelog": "36 characters; current and historical hashes."
+        },
         {
           "packVersion": "2026.11.09",
           "packSchemaVersion": 1,

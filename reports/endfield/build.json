@@ -1,14 +1,14 @@
 {
-  "changed": false,
-  "packVersion": "2026.11.09",
+  "changed": true,
+  "packVersion": "2026.11.30",
   "counts": {
-    "variants": 35,
+    "variants": 36,
     "skins": 0,
-    "images": 35
+    "images": 36
   },
   "gameIcon": "images/_game.webp",
   "hashes": {
-    "rosterVariants": 35,
+    "rosterVariants": 36,
     "currentEntries": 1652,
     "historicalOnlyEntries": 1292,
     "totalEntries": 2944,
@@ -1354,16 +1354,16 @@
   "warnings": [
     "Liino: kept bundled portrait (https://enka.network/ui/ef/charremoteicon/icon_chr_0035_liino.png: HTTP 404)"
   ],
-  "networkRequests": 8,
+  "networkRequests": 12,
   "manualReplacements": [],
-  "imageRequests": 1,
+  "imageRequests": 2,
   "archive": {
-    "packVersion": "2026.11.09",
+    "packVersion": "2026.11.30",
     "packSchemaVersion": 1,
     "minAppVersion": "0.1.0",
-    "url": "packs/endfield-2026.11.09.zip",
-    "sha256": "10a5a0e741a467e82e0872ad938aa24d3bcb803ece069409685a61dfba8bdfc1",
-    "sizeBytes": 837180,
-    "changelog": "35 characters; current and historical hashes."
+    "url": "packs/endfield-2026.11.30.zip",
+    "sha256": "18213963d5700ec97a87ee994bda69b9fd69ddac9506b24ba32eaa3394a255e8",
+    "sizeBytes": 860341,
+    "changelog": "36 characters; current and historical hashes."
   }
 }

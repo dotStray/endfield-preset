@@ -1,15 +1,15 @@
 {
   "packSchemaVersion": 1,
   "gameId": "endfield",
-  "packVersion": "2026.11.09",
-  "generatedAt": "2026-11-09T00:00:00Z",
+  "packVersion": "2026.11.30",
+  "generatedAt": "2026-11-30T00:00:00Z",
   "builder": "endfield-packbuilder/0.1.0",
   "authoredBy": "official",
   "minAppVersion": "0.1.0",
   "counts": {
-    "variants": 35,
+    "variants": 36,
     "skins": 0,
-    "images": 35
+    "images": 36
   },
   "sources": [
     {
@@ -27,7 +27,7 @@
     {
       "kind": "hashes",
       "url": "https://github.com/Dr-hydra/Better-Endfield",
-      "commit": "9ebb82bc1141415df3fbbd451aaa2363a4c69aa1",
+      "commit": "8a7cf68b5896bf66c5e9784d401637b8718909c4",
       "license": "AGPL-3.0"
     },
     {

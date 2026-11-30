@@ -452,6 +452,30 @@
     "image": "images/Gilberta.webp"
   },
   {
+    "internalName": "Kay",
+    "displayName": "Kay",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Kay",
+    "aliases": [
+      "小刻",
+      "Kay",
+      "ケーちゃん",
+      "케르",
+      "Кей",
+      "เค​ย์",
+      "chr_0040_sweetpie"
+    ],
+    "attributes": {
+      "element": "Natural",
+      "profession": "VANGUARD",
+      "weaponClass": "Lance",
+      "rarity": 6
+    },
+    "hashesPending": true,
+    "image": "images/Kay.webp"
+  },
+  {
     "internalName": "Laevatain",
     "displayName": "Laevatain",
     "baseCharacterId": null,

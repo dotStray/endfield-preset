@@ -1,5 +1,5 @@
-# Endfield 2026.11.09
+# Endfield 2026.11.30
 
-35 characters, 35 portraits, 2944 hash associations.
+36 characters, 36 portraits, 2944 hash associations.
 
 - Liino: kept bundled portrait (https://enka.network/ui/ef/charremoteicon/icon_chr_0035_liino.png: HTTP 404)

@@ -143,6 +143,14 @@
     "file": "images/Gilberta.webp",
     "packedSha256": "a3b6536836b9f436d0bbfa0000213568927c6c2f19648f57696d155c0fa006df"
   },
+  "Kay": {
+    "source": "https://enka.network/ui/ef/charremoteicon/icon_chr_0040_sweetpie.png",
+    "sha256": "514862716a193dc86d58e8e130b77a58e68e0efa93077a385b76db2fe31b4e2b",
+    "roundIcon": false,
+    "initialSeed": false,
+    "file": "images/Kay.webp",
+    "packedSha256": "dfc7abfdba67d9738b49079d84146ee299d9baef44b24251cd32df9431214239"
+  },
   "Laevatain": {
     "source": "https://enka.network/ui/ef/charremoteicon/icon_chr_0016_laevat.png",
     "sha256": "b76cb954b2032f26449c8cb507fcda7373c732340ae6daa31e3ce9f2b4b7b3b6",

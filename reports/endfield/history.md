@@ -26,6 +26,7 @@ Source observations stay in `ledger/endfield.json`; checksum-verified snapshots 
 | `Estella` — Estella | 45 | 48 | 0 |
 | `Fluorite` — Fluorite | 46 | 46 | 0 |
 | `Gilberta` — Gilberta | 39 | 42 | 0 |
+| `Kay` — Kay | 0 | 0 | 0 |
 | `Laevatain` — Laevatain | 57 | 61 | 0 |
 | `LastRite` — Last Rite | 55 | 62 | 0 |
 | `Lifeng` — Lifeng | 44 | 54 | 0 |

@@ -22,6 +22,7 @@ The parent shown is the one stored in the pack. Source rows describe the accepte
 | `Estella` — Estella | — (a character of its own) | Enka roster | explicit |
 | `Fluorite` — Fluorite | — (a character of its own) | Enka roster | explicit |
 | `Gilberta` — Gilberta | — (a character of its own) | Enka roster | explicit |
+| `Kay` — Kay | — (a character of its own) | Enka roster | explicit |
 | `Laevatain` — Laevatain | — (a character of its own) | Enka roster | explicit |
 | `LastRite` — Last Rite | — (a character of its own) | Enka roster | explicit |
 | `Lifeng` — Lifeng | — (a character of its own) | Enka roster | explicit |
