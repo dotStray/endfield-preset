@@ -1,5 +1,5 @@
 {
-  "changed": true,
+  "changed": false,
   "packVersion": "2026.11.30",
   "counts": {
     "variants": 36,
@@ -1354,9 +1354,9 @@
   "warnings": [
     "Liino: kept bundled portrait (https://enka.network/ui/ef/charremoteicon/icon_chr_0035_liino.png: HTTP 404)"
   ],
-  "networkRequests": 12,
+  "networkRequests": 8,
   "manualReplacements": [],
-  "imageRequests": 2,
+  "imageRequests": 1,
   "archive": {
     "packVersion": "2026.11.30",
     "packSchemaVersion": 1,
