@@ -1,0 +1,2344 @@
+{
+  "schema": 1,
+  "kind": "bem-character-catalog",
+  "character_id": "chr_0039_mimino",
+  "name": "米米诺",
+  "platform": "windows-x64",
+  "profile_id": "chr_0039_mimino-pc",
+  "revision": "20261216-1.7.2-hf1-native-sweep1",
+  "verified": true,
+  "world_resource": "chr_0039_mimino_postmodel",
+  "ui_resource": "chr_0039_mimino_uimodel",
+  "source_snapshot": {
+    "manifest_version": "2954fa80-23c1-1579-2b22-4ecfd6d70418"
+  },
+  "components": {
+    "0": {
+      "mesh_name": "S_actor_mimino_body_01_lod0",
+      "original_index_count": 2202,
+      "bone_names": [
+        "Bip001_Head",
+        "Bip001_Neck",
+        "Bip001_L_Thigh",
+        "Bip001_L_Thigh_SP_twist_1",
+        "Bip001_L_Thigh_SP_twist_0",
+        "Bip001_Pelvis",
+        "Bip001_R_Thigh",
+        "Bip001_R_Thigh_SP_twist_1",
+        "Bip001_R_Thigh_SP_twist_0"
+      ],
+      "materials": [
+        "M_actor_mimino_body_01"
+      ],
+      "material_textures": [
+        [
+          "T_actor_miminuo_body_01_D",
+          "T_actor_common_face_01_RD",
+          "T_actor_common_femaleskincolor02_lut_D"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_miminuo_body_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_face_01_RD"
+          },
+          {
+            "property": "_ShadowLutTex",
+            "name": "T_actor_common_femaleskincolor02_lut_D"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        12,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            },
+            {
+              "name": "COLOR",
+              "index": 0,
+              "format": "R8G8B8A8_SNORM",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 466,
+      "submeshes": [
+        {
+          "index_count": 2202,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 466,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-033c00d3105e29cb50dda47d6fd61a41:2197551084984147324",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:1861923293208134607",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_body_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:6967115946010310401",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_body_01_lod0"
+          }
+        }
+      }
+    },
+    "1": {
+      "mesh_name": "S_actor_mimino_brow_01_lod0",
+      "original_index_count": 3240,
+      "bone_names": [
+        "eyeLf07Joint",
+        "eyeLf06Joint",
+        "eyeLf05Joint",
+        "eyeLf08Joint",
+        "eyeLf01Joint",
+        "eyeLf02EyelashJoint",
+        "eyeLf03EyelashJoint",
+        "eyeLf04EyelashJoint",
+        "eyeLf01EyelashJoint",
+        "eyeLf05EyelashJoint",
+        "browLf04Joint",
+        "browLf02Joint",
+        "browLf05Joint",
+        "browLf03Joint",
+        "browLf01Joint",
+        "browLineLf02Joint",
+        "browLineLf01Joint",
+        "browLineLf03Joint",
+        "eyeRt06Joint",
+        "eyeRt07Joint",
+        "eyeRt05Joint",
+        "eyeRt08Joint",
+        "eyeRt01Joint",
+        "eyeRt05EyelashJoint",
+        "eyeRt04EyelashJoint",
+        "eyeRt03EyelashJoint",
+        "eyeRt02EyelashJoint",
+        "eyeRt01EyelashJoint",
+        "browRt04Joint",
+        "browRt02Joint",
+        "browRt03Joint",
+        "browRt05Joint",
+        "browRt01Joint",
+        "browLineRt01Joint",
+        "browLineRt02Joint",
+        "browLineRt03Joint",
+        "faceLfIrisJoint_b",
+        "eyeLfJoint_b",
+        "eyeRtJoint_b",
+        "faceRtIrisJoint_b"
+      ],
+      "materials": [
+        "M_actor_mimino_brow_01"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_face_01_D",
+          "T_actor_common_body_01_RD",
+          "T_actor_common_femaleskincolor02_lut_D"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_face_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_body_01_RD"
+          },
+          {
+            "property": "_ShadowLutTex",
+            "name": "T_actor_common_femaleskincolor02_lut_D"
+          }
+        ]
+      ],
+      "strides": [
+        40,
+        8,
+        32
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          4,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          12,
+          0,
+          4,
+          2
+        ],
+        [
+          13,
+          10,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [],
+      "layout_verified": true,
+      "source_layout_supported": false,
+      "vertex_count": 1180,
+      "submeshes": [
+        {
+          "index_count": 3240,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 1180,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-ac46567414fcee35db5a8ccaae7e3f05:4057628307324802917",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:-2348056143445802033",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_brow_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:-1435784687661779199",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_brow_01_lod0"
+          }
+        }
+      }
+    },
+    "2": {
+      "mesh_name": "S_actor_mimino_cloth_01_lod0",
+      "original_index_count": 101553,
+      "bone_names": [
+        "cloth_M_scarf_b_01_jnt",
+        "cloth_M_bowTie_a_01_jnt",
+        "cloth_M_scarf_b_02_jnt",
+        "cloth_M_scarf_b_03_jnt",
+        "cloth_R_jacketZipper_a_01_jnt",
+        "Bip001_Spine2",
+        "Bip001_Neck",
+        "Bip001_Head",
+        "acc_R_card_a_01_jnt",
+        "Bip001_L_Clavicle",
+        "Bip001_R_Clavicle",
+        "breast_R_base_a_01_jnt",
+        "Bip001_Spine1",
+        "breast_L_base_a_01_jnt",
+        "acc_L_headphonecable_b_02_jnt",
+        "cloth_M_scarf_a_01_jnt",
+        "cloth_M_scarf_a_02_jnt",
+        "cloth_R_jacket_a_03_jnt",
+        "cloth_R_jacket_a_02_jnt",
+        "cloth_R_jacketZipper_a_02_jnt",
+        "Bip001_R_UpperArm_SP_twist_0",
+        "acc_L_headphonecable_b_01_jnt",
+        "acc_R_headphonecable_a_01_jnt",
+        "acc_L_headphonecable_a_01_jnt",
+        "acc_L_headphonecable_a_02_jnt",
+        "acc_L_headphonecable_a_03_jnt",
+        "Bip001_L_Finger22",
+        "Bip001_L_Finger21",
+        "Bip001_L_Finger01",
+        "Bip001_L_Hand",
+        "Bip001_L_Finger0",
+        "Bip001_L_Forearm_SP_twist_1",
+        "Bip001_L_Hand_corrective_ty_minus",
+        "Bip001_L_Finger11",
+        "Bip001_L_Finger1",
+        "Bip001_L_Finger12",
+        "Bip001_L_Finger2",
+        "Bip001_L_Finger41",
+        "Bip001_L_Finger4",
+        "Bip001_L_Finger42",
+        "Bip001_L_Finger3",
+        "cloth_L_dnsleeve_c_02_jnt",
+        "Bip001_L_Finger32",
+        "Bip001_L_Finger31",
+        "Bip001_L_Finger02",
+        "Bip001_L_Hand_corrective_ty_plus",
+        "Bip001_R_Finger21",
+        "Bip001_R_Finger22",
+        "Bip001_R_Hand",
+        "Bip001_R_Finger01",
+        "Bip001_R_Finger0",
+        "Bip001_R_Forearm_SP_twist_1",
+        "Bip001_R_Hand_corrective_ty_minus",
+        "Bip001_R_Finger1",
+        "Bip001_R_Finger11",
+        "Bip001_R_Finger12",
+        "Bip001_R_Finger2",
+        "Bip001_R_Finger42",
+        "Bip001_R_Finger41",
+        "Bip001_R_Finger4",
+        "Bip001_R_Finger3",
+        "cloth_R_dnsleeve_c_02_jnt",
+        "Bip001_R_Finger32",
+        "Bip001_R_Finger31",
+        "Bip001_R_Finger02",
+        "Bip001_R_Hand_corrective_ty_plus",
+        "Bip001_L_Thigh_SP_twist_1",
+        "Bip001_L_Thigh",
+        "Bip001_R_Thigh_SP_twist_1",
+        "Bip001_R_Thigh",
+        "acc_R_card_a_02_jnt",
+        "hair_L_sidehair_c_01_jnt",
+        "hair_L_sidehairTape_a_01_jnt",
+        "hair_L_sidehairTape_c_01_jnt",
+        "hair_R_sidehair_c_01_jnt",
+        "hair_R_sidehairTape_a_01_jnt",
+        "hair_R_sidehairTape_c_01_jnt",
+        "Bip001_L_Calf_SP_twist_1",
+        "Bip001_L_Foot",
+        "Bip001_L_Foot_corrective_ty_plus",
+        "Bip001_R_Calf_SP_twist_1",
+        "Bip001_R_Foot_corrective_ty_plus",
+        "Bip001_R_Foot",
+        "Bip001_L_Toe0",
+        "Bip001_R_Toe0",
+        "Bip001_Pelvis",
+        "Bip001_Spine",
+        "cloth_L_pocket_a_01_jnt",
+        "cloth_R_jacket_a_01_jnt",
+        "cloth_L_jacket_a_03_jnt",
+        "cloth_L_jacket_a_02_jnt",
+        "cloth_L_jacket_a_01_jnt",
+        "cloth_L_highBoots_a_02_jnt",
+        "cloth_L_highBoots_a_01_jnt",
+        "cloth_L_highBoots_b_01_jnt",
+        "cloth_L_highBoots_b_02_jnt",
+        "cloth_R_highBoots_a_01_jnt",
+        "cloth_R_highBoots_a_02_jnt",
+        "cloth_R_highBoots_b_01_jnt",
+        "cloth_R_highBoots_b_02_jnt",
+        "Bip001_L_Thigh_SP_twist_0",
+        "Bip001_R_Thigh_SP_twist_0",
+        "Bip001_L_Thigh_corrective_ty_plus",
+        "Bip001_L_Thigh_corrective_tz_minus",
+        "cloth_L_skirt_b_01_jnt",
+        "Bip001_R_Thigh_corrective_tz_minus",
+        "cloth_L_skirt_c_01_jnt",
+        "cloth_R_skirt_b_01_jnt",
+        "Bip001_L_Calf_corrective_ty_plus",
+        "Bip001_L_Calf",
+        "Bip001_L_Calf_SP_twist_0",
+        "Bip001_R_Calf_corrective_ty_plus",
+        "Bip001_R_Calf",
+        "Bip001_R_Calf_SP_twist_0",
+        "Bip001_L_UpperArm_SP_twist_0",
+        "Bip001_L_Foot_corrective_ty_minus",
+        "Bip001_L_Calf_corrective_ty_minus",
+        "Bip001_R_Foot_corrective_ty_minus",
+        "Bip001_R_Calf_corrective_ty_minus",
+        "cloth_R_strap_a_02_jnt",
+        "cloth_R_strap_a_01_jnt",
+        "cloth_L_strap_a_01_jnt",
+        "cloth_L_strap_a_02_jnt",
+        "Bip001_L_UpperArm_corrective_tz_plus",
+        "Bip001_R_UpperArm_corrective_tz_plus",
+        "cloth_L_skirt_a_01_jnt",
+        "Bip001_L_Thigh_corrective_ty_minus",
+        "cloth_R_skirt_c_01_jnt",
+        "cloth_R_skirt_a_01_jnt",
+        "cloth_R_pocket_a_01_jnt",
+        "Bip001_R_Thigh_corrective_ty_minus",
+        "cloth_L_jacket_c_01_jnt",
+        "cloth_L_jacket_b_01_jnt",
+        "Bip001_L_UpperArm_SP_twist_1",
+        "cloth_L_upsleeve_b_01_jnt",
+        "cloth_L_upsleeve_c_01_jnt",
+        "Bip001_L_Forearm",
+        "cloth_L_upsleeve_a_01_jnt",
+        "Bip001_L_Forearm_corrective_ty_minus",
+        "Bip001_L_Forearm_corrective_ty_plus",
+        "cloth_L_dnsleeve_b_02_jnt",
+        "cloth_L_dnsleeve_a_02_jnt",
+        "cloth_L_dnsleeve_d_02_jnt",
+        "cloth_L_upsleeve_d_01_jnt",
+        "cloth_L_dnsleeve_a_01_jnt",
+        "cloth_L_dnsleeve_d_01_jnt",
+        "cloth_L_dnsleeve_b_01_jnt",
+        "cloth_L_dnsleeve_c_01_jnt",
+        "cloth_R_upsleeve_b_01_jnt",
+        "Bip001_R_UpperArm_SP_twist_1",
+        "cloth_R_upsleeve_c_01_jnt",
+        "Bip001_R_Forearm",
+        "cloth_R_upsleeve_a_01_jnt",
+        "Bip001_R_Forearm_corrective_ty_minus",
+        "Bip001_R_Forearm_corrective_ty_plus",
+        "cloth_R_dnsleeve_b_02_jnt",
+        "cloth_R_dnsleeve_a_02_jnt",
+        "cloth_R_dnsleeve_d_02_jnt",
+        "cloth_R_upsleeve_d_01_jnt",
+        "cloth_R_dnsleeve_a_01_jnt",
+        "cloth_R_dnsleeve_d_01_jnt",
+        "cloth_R_dnsleeve_b_01_jnt",
+        "cloth_R_dnsleeve_c_01_jnt",
+        "cloth_L_jacket_b_02_jnt",
+        "cloth_L_jacket_b_03_jnt",
+        "cloth_L_jacket_c_02_jnt",
+        "cloth_R_jacket_c_01_jnt",
+        "cloth_L_jacket_c_03_jnt",
+        "cloth_L_coatPocket_a_01_jnt",
+        "cloth_L_coatPocket_b_01_jnt",
+        "cloth_R_jacket_c_02_jnt",
+        "cloth_R_jacket_c_03_jnt",
+        "cloth_R_jacket_b_01_jnt",
+        "cloth_R_jacket_b_02_jnt",
+        "cloth_R_jacket_b_03_jnt",
+        "cloth_R_coatPocket_a_01_jnt",
+        "cloth_R_coatPocket_b_01_jnt",
+        "hair_L_sidehairTape_c_02_jnt",
+        "hair_R_sidehairTape_c_02_jnt"
+      ],
+      "materials": [
+        "M_actor_mimino_cloth_01"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_cloth_01_D",
+          "T_actor_mimino_cloth_01_N",
+          "T_actor_common_cloth_04_RD",
+          "T_actor_mimino_cloth_01_P",
+          "T_actor_mimino_cloth_01_ST",
+          "T_actor_pograni_cloth_02_RS"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_cloth_01_D"
+          },
+          {
+            "property": "_BumpMap",
+            "name": "T_actor_mimino_cloth_01_N"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_cloth_04_RD"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_cloth_01_P"
+          },
+          {
+            "property": "_OutlineMask",
+            "name": "T_actor_mimino_cloth_01_ST"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_pograni_cloth_02_RS"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        12,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            },
+            {
+              "name": "COLOR",
+              "index": 0,
+              "format": "R8G8B8A8_SNORM",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 28666,
+      "submeshes": [
+        {
+          "index_count": 101553,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 28666,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-50fc36228adae4165c14bb7c0d95e7d0:-1059087747631587860",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:-3226384772519214129",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_cloth_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:4843968018725107457",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_cloth_01_lod0"
+          }
+        }
+      }
+    },
+    "3": {
+      "mesh_name": "S_actor_mimino_cloth_02_lod0",
+      "original_index_count": 5730,
+      "bone_names": [
+        "acc_L_armlet_a_01_jnt",
+        "acc_R_armlet_a_01_jnt"
+      ],
+      "materials": [
+        "M_actor_mimino_cloth_04"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_cloth_02_D",
+          "T_actor_mimino_cloth_02_N",
+          "T_actor_mimino_cloth_02_P",
+          "T_fx_flow_47b_M"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_cloth_02_D"
+          },
+          {
+            "property": "_BumpMap",
+            "name": "T_actor_mimino_cloth_02_N"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_cloth_02_P"
+          },
+          {
+            "property": "_ParallaxTex",
+            "name": "T_fx_flow_47b_M"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        12,
+        4
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          1
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            },
+            {
+              "name": "COLOR",
+              "index": 0,
+              "format": "R8G8B8A8_SNORM",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 2706,
+      "submeshes": [
+        {
+          "index_count": 5730,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 2706,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-20e9fd9f67d88dda9b0b470a0f7f8ea7:-922763950523808357",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:5067560182585770959",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_cloth_02_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:5458110078190450433",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_cloth_02_lod0"
+          }
+        }
+      }
+    },
+    "4": {
+      "mesh_name": "S_actor_mimino_cloth_03_lod0",
+      "original_index_count": 3156,
+      "bone_names": [
+        "hair_L_sidehair_c_01_jnt",
+        "hair_L_sidehairTape_d_01_jnt",
+        "hair_L_sidehairTape_d_02_jnt",
+        "hair_L_sidehairTape_b_01_jnt",
+        "hair_L_sidehairTape_b_02_jnt",
+        "hair_R_sidehair_c_01_jnt",
+        "hair_R_sidehairTape_d_01_jnt",
+        "hair_R_sidehairTape_d_02_jnt",
+        "hair_R_sidehairTape_b_01_jnt",
+        "hair_R_sidehairTape_b_02_jnt"
+      ],
+      "materials": [
+        "M_actor_mimino_cloth_03"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_cloth_01_D",
+          "T_actor_mimino_cloth_01_N",
+          "T_actor_common_cloth_04_RD",
+          "T_actor_mimino_cloth_01_P",
+          "T_actor_camille_cloth_01_ST",
+          "T_actor_pograni_cloth_02_RS"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_cloth_01_D"
+          },
+          {
+            "property": "_BumpMap",
+            "name": "T_actor_mimino_cloth_01_N"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_cloth_04_RD"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_cloth_01_P"
+          },
+          {
+            "property": "_OutlineMask",
+            "name": "T_actor_camille_cloth_01_ST"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_pograni_cloth_02_RS"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        12,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            },
+            {
+              "name": "COLOR",
+              "index": 0,
+              "format": "R8G8B8A8_SNORM",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 1128,
+      "submeshes": [
+        {
+          "index_count": 3156,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 1128,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-a5ee493af1d510e3629b8d2c5b0e62af:5703684564705346221",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:2910757730694415311",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_cloth_03_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:-3895511899382057215",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_cloth_03_lod0"
+          }
+        }
+      }
+    },
+    "5": {
+      "mesh_name": "S_actor_mimino_eyeshadow_01_lod0",
+      "original_index_count": 198,
+      "bone_names": [
+        "eyeLf03Joint",
+        "eyeLf04Joint",
+        "eyeLf05Joint",
+        "eyeLf02Joint",
+        "eyeLf01Joint",
+        "eyeLf03IrissdJoint",
+        "eyeLf06Joint",
+        "eyeLf07Joint",
+        "eyeRt03Joint",
+        "eyeRt04Joint",
+        "eyeRt05Joint",
+        "eyeRt02Joint",
+        "eyeRt01Joint",
+        "eyeRt03IrissdJoint",
+        "eyeRt06Joint",
+        "eyeRt07Joint"
+      ],
+      "materials": [
+        "M_eyewhiteshadow_common_01",
+        "M_eyeshadow_common_05"
+      ],
+      "material_textures": [
+        [
+          "T_actor_common_eyeshadow_01_M"
+        ],
+        [
+          "T_actor_common_eyeshadow_01_M"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_common_eyeshadow_01_M"
+          }
+        ],
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_common_eyeshadow_01_M"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        8,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 56,
+      "submeshes": [
+        {
+          "index_count": 198,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 56,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-ac46567414fcee35db5a8ccaae7e3f05:-7272564129413064859",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:5803592970536829903",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_eyeshadow_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:4505284790745593601",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_eyeshadow_01_lod0"
+          }
+        }
+      }
+    },
+    "6": {
+      "mesh_name": "S_actor_mimino_face_01_lod0",
+      "original_index_count": 9852,
+      "bone_names": [
+        "lipLup3Joint",
+        "lipLup2Joint",
+        "lipLup1Joint",
+        "lipLup4Joint",
+        "lipMupJoint",
+        "lipRup4Joint",
+        "lipRup3Joint",
+        "lipRup2Joint",
+        "lipRup1Joint",
+        "lipRdn1Joint",
+        "lipRdn2Joint",
+        "lipRdn3Joint",
+        "lipRdn4Joint",
+        "lipMdnJoint",
+        "lipLdn4Joint",
+        "lipLdn3Joint",
+        "lipLdn2Joint",
+        "lipLdn1Joint",
+        "Bip001_Head",
+        "faceRtCheekOtUpJoint",
+        "faceRtCheekOtJoint",
+        "faceRtCheekOtDnJoint",
+        "faceRtCheekOtInJoint",
+        "eyeRt05Joint",
+        "eyeRt06Joint",
+        "eyeRt03Joint",
+        "eyeRt04Joint",
+        "faceMdJawDnJoint",
+        "faceLfCheekOtDnJoint",
+        "faceLfCheekOtJoint",
+        "faceLfCheekOtUpJoint",
+        "faceLfCheekOtInJoint",
+        "eyeLf06Joint",
+        "eyeLf05Joint",
+        "eyeLf03Joint",
+        "eyeLf04Joint",
+        "eyeLf07Joint",
+        "eyeLf08Joint",
+        "eyeLf01Joint",
+        "eyeLf02Joint",
+        "NoseMd01Joint",
+        "eyeRt02Joint",
+        "eyeRt01Joint",
+        "eyeRt08Joint",
+        "eyeRt07Joint",
+        "lineJoint",
+        "line_toothJoint",
+        "faceMdToothUpJoint",
+        "faceMdToothDnJoint",
+        "TongueMd02Joint",
+        "TongueMd03Joint",
+        "TongueMd04Joint",
+        "TongueMd01Joint"
+      ],
+      "materials": [
+        "M_actor_mimino_face_01"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_face_01_D",
+          "T_actor_common_face_01_RD",
+          "T_actor_common_female_emotion_atlas_01_D",
+          "T_actor_common_face_01_hl_M",
+          "T_actor_common_female_face_01_ST",
+          "T_actor_common_female_face_03_SDF",
+          "T_actor_common_female_face_03_cm_M",
+          "T_actor_common_femaleskincolor02_lut_D"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_face_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_face_01_RD"
+          },
+          {
+            "property": "_EmotionMap",
+            "name": "T_actor_common_female_emotion_atlas_01_D"
+          },
+          {
+            "property": "_HighlightMap",
+            "name": "T_actor_common_face_01_hl_M"
+          },
+          {
+            "property": "_OutlineMask",
+            "name": "T_actor_common_female_face_01_ST"
+          },
+          {
+            "property": "_SDFLightmap",
+            "name": "T_actor_common_female_face_03_SDF"
+          },
+          {
+            "property": "_SDFMask",
+            "name": "T_actor_common_female_face_03_cm_M"
+          },
+          {
+            "property": "_ShadowLutTex",
+            "name": "T_actor_common_femaleskincolor02_lut_D"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        12,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            },
+            {
+              "name": "COLOR",
+              "index": 0,
+              "format": "R8G8B8A8_SNORM",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 1943,
+      "submeshes": [
+        {
+          "index_count": 9852,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 1943,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-37edb37d9d045411e0fe4b597a3a042f:7576891547173920560",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:-8121373969767578673",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_face_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:-153363535198587135",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_face_01_lod0"
+          }
+        }
+      }
+    },
+    "7": {
+      "mesh_name": "S_actor_mimino_fur_01_lod0_20",
+      "original_index_count": 46800,
+      "bone_names": [
+        "ear_R_base_a_02_jnt",
+        "ear_R_base_a_01_jnt",
+        "Bip001_Head",
+        "ear_L_base_a_02_jnt",
+        "ear_L_base_a_01_jnt"
+      ],
+      "materials": [
+        "M_actor_mimino_fur_01",
+        "M_actor_mimino_fur_02"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_hair_01_D",
+          "T_actor_common_hair_01_RD",
+          "T_actor_mimino_hair_01_P",
+          "T_actor_miminuo_hair_01_RS"
+        ],
+        [
+          "T_actor_mimino_hair_01_D",
+          "T_actor_common_hair_02_RD",
+          "T_actor_mimino_fur_01_P",
+          "T_actor_common_fur_01_M",
+          "T_actor_tangtang_hair_01_P",
+          "T_actor_common_hair_03_RS"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_hair_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_hair_01_RD"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_hair_01_P"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_miminuo_hair_01_RS"
+          }
+        ],
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_hair_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_hair_02_RD"
+          },
+          {
+            "property": "_FurDirMap",
+            "name": "T_actor_mimino_fur_01_P"
+          },
+          {
+            "property": "_FurMap",
+            "name": "T_actor_common_fur_01_M"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_tangtang_hair_01_P"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_common_hair_03_RS"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        16,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          5,
+          0,
+          2,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [],
+      "layout_verified": true,
+      "source_layout_supported": false,
+      "vertex_count": 8120,
+      "submeshes": [
+        {
+          "index_count": 2340,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 406,
+          "topology": "Triangles"
+        },
+        {
+          "index_count": 44460,
+          "first_byte": 9360,
+          "base_vertex": 0,
+          "first_vertex": 406,
+          "vertex_count": 7714,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-781e862648084286a9351e1ed5f970a1:2900029343964550449",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:-4221808778192731185",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_fur_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:5471530550811391745",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_fur_01_lod0"
+          }
+        }
+      }
+    },
+    "8": {
+      "mesh_name": "S_actor_mimino_fur_02_lod0_20",
+      "original_index_count": 18720,
+      "bone_names": [
+        "Bip001_Neck",
+        "Bip001_Spine2",
+        "Bip001_L_Clavicle",
+        "Bip001_L_UpperArm_corrective_tz_plus",
+        "Bip001_R_Clavicle",
+        "Bip001_L_UpperArm_SP_twist_0",
+        "breast_R_base_a_01_jnt",
+        "Bip001_R_UpperArm_corrective_tz_plus",
+        "Bip001_R_UpperArm_SP_twist_0",
+        "breast_L_base_a_01_jnt"
+      ],
+      "materials": [
+        "M_actor_mimino_cloth_02",
+        "M_actor_mimino_fur_03"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_cloth_01_D",
+          "T_actor_whiten_cloth_01_N",
+          "T_actor_common_cloth_04_RD",
+          "T_actor_mimino_cloth_01_P",
+          "T_actor_common_cloth_02_RS"
+        ],
+        [
+          "T_actor_mimino_cloth_01_D",
+          "T_actor_mimino_cloth_01_N",
+          "T_actor_common_cloth_04_RD",
+          "T_actor_pelica_cloth_01_E",
+          "T_actor_whiten_fur_02_M",
+          "T_actor_whiten_fur_01_M",
+          "T_actor_pelica_cloth_01_P",
+          "T_actor_common_cloth_04_RS"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_cloth_01_D"
+          },
+          {
+            "property": "_BumpMap",
+            "name": "T_actor_whiten_cloth_01_N"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_cloth_04_RD"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_cloth_01_P"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_common_cloth_02_RS"
+          }
+        ],
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_cloth_01_D"
+          },
+          {
+            "property": "_BumpMap",
+            "name": "T_actor_mimino_cloth_01_N"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_cloth_04_RD"
+          },
+          {
+            "property": "_EmissionMap",
+            "name": "T_actor_pelica_cloth_01_E"
+          },
+          {
+            "property": "_FurDirMap",
+            "name": "T_actor_whiten_fur_02_M"
+          },
+          {
+            "property": "_FurMap",
+            "name": "T_actor_whiten_fur_01_M"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_pelica_cloth_01_P"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_common_cloth_04_RS"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        16,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          5,
+          0,
+          2,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [],
+      "layout_verified": true,
+      "source_layout_supported": false,
+      "vertex_count": 3920,
+      "submeshes": [
+        {
+          "index_count": 936,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 196,
+          "topology": "Triangles"
+        },
+        {
+          "index_count": 17784,
+          "first_byte": 3744,
+          "base_vertex": 0,
+          "first_vertex": 196,
+          "vertex_count": 3724,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-2974cb9985824a3f6a68a80a778a8d3a:1260481220664906172",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:-6471134025384901681",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_fur_02_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:402927602526877441",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_fur_02_lod0"
+          }
+        }
+      }
+    },
+    "9": {
+      "mesh_name": "S_actor_mimino_hair_01_lod0",
+      "original_index_count": 38514,
+      "bone_names": [
+        "hair_R_sidehair_c_01_jnt",
+        "hair_R_sidehair_c_02_jnt",
+        "Bip001_Head",
+        "hair_R_sidehair_d_01_jnt",
+        "hair_R_sidehair_d_02_jnt",
+        "hair_M_back_a_02_jnt",
+        "hair_M_back_a_01_jnt",
+        "hair_L_sidehair_d_01_jnt",
+        "hair_R_bangs_a_01_jnt",
+        "hair_R_bangs_a_02_jnt",
+        "hair_L_sidehair_d_02_jnt",
+        "hair_L_sidehair_c_01_jnt",
+        "hair_L_sidehair_c_02_jnt",
+        "hair_R_sidehair_a_01_jnt",
+        "hair_R_sidehair_a_02_jnt",
+        "hair_L_sidehair_a_01_jnt",
+        "hair_L_sidehair_a_02_jnt",
+        "hair_R_sidehair_b_03_jnt",
+        "hair_R_sidehair_b_04_jnt",
+        "hair_R_sidehair_b_02_jnt",
+        "hair_R_sidehair_b_01_jnt",
+        "hair_L_sidehair_b_03_jnt",
+        "hair_L_sidehair_b_04_jnt",
+        "hair_L_sidehair_b_02_jnt",
+        "hair_L_sidehair_b_01_jnt",
+        "hair_L_bangs_a_01_jnt",
+        "hair_L_bangs_a_02_jnt",
+        "hair_M_bangs_a_01_jnt",
+        "hair_M_bangs_a_02_jnt",
+        "ear_L_base_a_01_jnt",
+        "ear_L_base_a_02_jnt",
+        "ear_R_base_a_01_jnt",
+        "ear_R_base_a_02_jnt"
+      ],
+      "materials": [
+        "M_actor_mimino_hair_01",
+        "M_actor_mimino_hairt_01"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_hair_01_D",
+          "T_actor_common_hair_01_RD",
+          "T_actor_common_hairline_03_M",
+          "T_actor_mimino_hair_01_P",
+          "T_actor_mimino_hair_01_ST",
+          "T_actor_miminuo_hair_01_RS",
+          "T_actor_mimino_hair_01_HN",
+          "T_actor_common_hairst_01_ST"
+        ],
+        [
+          "T_actor_mimino_hair_01_D",
+          "T_actor_common_hair_01_RD",
+          "T_actor_common_hairline_03_M",
+          "T_actor_mimino_hair_01_P",
+          "T_actor_mimino_hair_01_ST",
+          "T_actor_miminuo_hair_01_RS",
+          "T_actor_mimino_hair_01_HN",
+          "T_actor_common_hairst_01_ST"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_hair_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_hair_01_RD"
+          },
+          {
+            "property": "_LineMap",
+            "name": "T_actor_common_hairline_03_M"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_hair_01_P"
+          },
+          {
+            "property": "_OutlineMask",
+            "name": "T_actor_mimino_hair_01_ST"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_miminuo_hair_01_RS"
+          },
+          {
+            "property": "_SplitNormalMap",
+            "name": "T_actor_mimino_hair_01_HN"
+          },
+          {
+            "property": "_StrokeMap",
+            "name": "T_actor_common_hairst_01_ST"
+          }
+        ],
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_hair_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_hair_01_RD"
+          },
+          {
+            "property": "_LineMap",
+            "name": "T_actor_common_hairline_03_M"
+          },
+          {
+            "property": "_MetallicGlossMap",
+            "name": "T_actor_mimino_hair_01_P"
+          },
+          {
+            "property": "_OutlineMask",
+            "name": "T_actor_mimino_hair_01_ST"
+          },
+          {
+            "property": "_SpecRampMap",
+            "name": "T_actor_miminuo_hair_01_RS"
+          },
+          {
+            "property": "_SplitNormalMap",
+            "name": "T_actor_mimino_hair_01_HN"
+          },
+          {
+            "property": "_StrokeMap",
+            "name": "T_actor_common_hairst_01_ST"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        12,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            },
+            {
+              "name": "COLOR",
+              "index": 0,
+              "format": "R8G8B8A8_SNORM",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 10706,
+      "submeshes": [
+        {
+          "index_count": 38514,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 10706,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-5b4f5cb10d92497d360e5f48160ac2c7:7196573112247909016",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:-4597945648464313393",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_hair_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:-9138116461710706943",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_hair_01_lod0"
+          }
+        }
+      }
+    },
+    "10": {
+      "mesh_name": "S_actor_mimino_hairshadow_01_lod0",
+      "original_index_count": 438,
+      "bone_names": [
+        "hair_L_bangs_a_01_jnt",
+        "hair_L_bangs_a_02_jnt",
+        "Bip001_Head",
+        "hair_L_sidehair_a_01_jnt",
+        "hair_L_sidehair_a_02_jnt",
+        "hair_R_bangs_a_01_jnt",
+        "hair_R_bangs_a_02_jnt",
+        "hair_M_bangs_a_02_jnt",
+        "hair_M_bangs_a_01_jnt",
+        "hair_R_sidehair_a_01_jnt",
+        "hair_R_sidehair_a_02_jnt"
+      ],
+      "materials": [
+        "M_hairshadow_common_03"
+      ],
+      "material_textures": [
+        []
+      ],
+      "material_texture_properties": [
+        []
+      ],
+      "strides": [
+        16,
+        8,
+        12
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          12,
+          4,
+          4,
+          2
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDWEIGHTS",
+              "index": 0,
+              "format": "R16G16B16A16_UNORM",
+              "stride": 8
+            },
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 150,
+      "submeshes": [
+        {
+          "index_count": 438,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 150,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-ac46567414fcee35db5a8ccaae7e3f05:8687286228121753445",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:2599505235950257103",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_hairshadow_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:-8015665621828536575",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_hairshadow_01_lod0"
+          }
+        }
+      }
+    },
+    "11": {
+      "mesh_name": "S_actor_mimino_iris_01_lod0",
+      "original_index_count": 756,
+      "bone_names": [
+        "faceRtHighlightJoint_b",
+        "faceLfHighlightJoint_b",
+        "faceLfPupilJoint",
+        "faceLfIrisJoint",
+        "faceRtHighlightJoint",
+        "faceLfHighlightJoint",
+        "faceRtPupilJoint",
+        "faceRtIrisJoint"
+      ],
+      "materials": [
+        "M_actor_mimino_iris_01"
+      ],
+      "material_textures": [
+        [
+          "T_actor_mimino_iris_01_D",
+          "T_actor_common_body_01_RD",
+          "T_actor_common_matcap_02_D"
+        ]
+      ],
+      "material_texture_properties": [
+        [
+          {
+            "property": "_BaseMap",
+            "name": "T_actor_mimino_iris_01_D"
+          },
+          {
+            "property": "_DiffRampMap",
+            "name": "T_actor_common_body_01_RD"
+          },
+          {
+            "property": "_MatcapTex",
+            "name": "T_actor_common_matcap_02_D"
+          }
+        ]
+      ],
+      "strides": [
+        16,
+        8,
+        4
+      ],
+      "attributes": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          1
+        ],
+        [
+          13,
+          6,
+          4,
+          2
+        ]
+      ],
+      "source_streams": [
+        {
+          "semantics": [
+            {
+              "name": "POSITION",
+              "index": 0,
+              "format": "R32G32B32_FLOAT",
+              "stride": 12
+            },
+            {
+              "name": "ENCODEDDATA",
+              "index": 0,
+              "format": "R32_UINT",
+              "stride": 4
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "TEXCOORD",
+              "index": 0,
+              "format": "R32G32_FLOAT",
+              "stride": 8
+            }
+          ]
+        },
+        {
+          "semantics": [
+            {
+              "name": "BLENDINDICES",
+              "index": 0,
+              "format": "R8G8B8A8_UINT",
+              "stride": 4
+            }
+          ]
+        }
+      ],
+      "layout_verified": true,
+      "source_layout_supported": true,
+      "vertex_count": 182,
+      "submeshes": [
+        {
+          "index_count": 756,
+          "first_byte": 0,
+          "base_vertex": 0,
+          "first_vertex": 0,
+          "vertex_count": 182,
+          "topology": "Triangles"
+        }
+      ],
+      "evidence": {
+        "mesh_id": "cab-ac46567414fcee35db5a8ccaae7e3f05:4700264170155939685",
+        "world_ui": "offline-equivalent",
+        "observations": {
+          "chr_0039_mimino_postmodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.3712.1345531.jsonl",
+            "process_id": 3712,
+            "renderer_id": "cab-9344247812b999c002754965e46979e7:6747599207180551119",
+            "path": "chr_0039_mimino_postmodel/Mesh_all/lod0/S_actor_mimino_iris_01_lod0"
+          },
+          "chr_0039_mimino_uimodel": {
+            "kind": "direct",
+            "run": "1-7-2-hf1-mimino",
+            "file": "1-7-2-hf1-mimino.18612.2197125.jsonl",
+            "process_id": 18612,
+            "renderer_id": "cab-45559b6df5ebb23f7279d49240630b52:-6638879321344018687",
+            "path": "chr_0039_mimino_uimodel/Mesh_all/lod0/S_actor_mimino_iris_01_lod0"
+          }
+        }
+      }
+    }
+  },
+  "entries": {},
+  "textures": {},
+  "preserved_globals": {},
+  "mapping_status": "source-resource-identities-pending",
+  "excluded_components": [],
+  "evidence": [
+    "CUSTOM_MODEL_RUNTIME_SWEEP_20260919.md"
+  ],
+  "note": "Runtime observation plus offline identity join; excluded components stay outside the shared BEM contract. Source resource mappings remain separate.",
+  "game": {
+    "windows-x64": "1.7.2",
+    "android-arm64": "1.7.2",
+    "hotfix": 1
+  }
+}

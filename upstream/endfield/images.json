@@ -191,6 +191,14 @@
     "file": "images/MiFu.webp",
     "packedSha256": "94b51d5bec688efa54b196b65b38237fee0917b13f4202b3dff1f735371eb7cd"
   },
+  "Mimino": {
+    "source": "https://enka.network/ui/ef/charremoteicon/icon_chr_0039_mimino.png",
+    "sha256": "484e3986ff7987e18b35a7686e873da7c1cc5cbdc7094c5e3974c99075827f47",
+    "roundIcon": false,
+    "initialSeed": false,
+    "file": "images/Mimino.webp",
+    "packedSha256": "899490cdd6c5f15a3f3c11448348feb5e539b5b864a539510045a19ddedcb7af"
+  },
   "Perlica": {
     "source": "https://enka.network/ui/ef/charremoteicon/icon_chr_0004_pelica.png",
     "sha256": "2fc4ac7174f4502420327c25deecee8c83c6f8dbe8a7fe66005272aafb8c458c",

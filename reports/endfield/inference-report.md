@@ -28,6 +28,7 @@ The parent shown is the one stored in the pack. Source rows describe the accepte
 | `Lifeng` — Lifeng | — (a character of its own) | Enka roster | explicit |
 | `Liino` — Liino | — (a character of its own) | Enka roster | explicit |
 | `MiFu` — Mi Fu | — (a character of its own) | Enka roster | explicit |
+| `Mimino` — Mimino | — (a character of its own) | Enka roster | explicit |
 | `Perlica` — Perlica | — (a character of its own) | Enka roster | explicit |
 | `Pogranichnik` — Pogranichnik | — (a character of its own) | Enka roster | explicit |
 | `Purrchena` — Purrchena | — (a character of its own) | Enka roster | explicit |

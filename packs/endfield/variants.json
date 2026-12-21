@@ -601,6 +601,31 @@
     "image": "images/MiFu.webp"
   },
   {
+    "internalName": "Mimino",
+    "displayName": "Mimino",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Mimino",
+    "aliases": [
+      "米米諾",
+      "米米诺",
+      "Mimino",
+      "ミミノ",
+      "미미노",
+      "Мимино",
+      "มิ​มิ​โน",
+      "chr_0039_mimino"
+    ],
+    "attributes": {
+      "element": "Physical",
+      "profession": "SUPPORTER",
+      "weaponClass": "Pistol",
+      "rarity": 5
+    },
+    "hashesPending": true,
+    "image": "images/Mimino.webp"
+  },
+  {
     "internalName": "Perlica",
     "displayName": "Perlica",
     "baseCharacterId": null,

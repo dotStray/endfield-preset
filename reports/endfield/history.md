@@ -32,6 +32,7 @@ Source observations stay in `ledger/endfield.json`; checksum-verified snapshots 
 | `Lifeng` — Lifeng | 44 | 54 | 0 |
 | `Liino` — Liino | 66 | 0 | 0 |
 | `MiFu` — Mi Fu | 51 | 0 | 0 |
+| `Mimino` — Mimino | 0 | 0 | 0 |
 | `Perlica` — Perlica | 49 | 53 | 0 |
 | `Pogranichnik` — Pogranichnik | 52 | 60 | 0 |
 | `Purrchena` — Purrchena | 38 | 0 | 0 |

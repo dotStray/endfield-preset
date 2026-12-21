@@ -2,8 +2,8 @@
   "catalog": {
     "repo": "Dr-hydra/Better-Endfield",
     "path": "tools/CustomModel/catalog",
-    "head": "af76a8c3118d9c75d6a370ac02a308bd6ef951db",
-    "headDate": "2026-12-09T11:57:28Z",
+    "head": "6dd0b729416cc009dca93da2bf9eef41d30d8959",
+    "headDate": "2026-12-17T12:46:22Z",
     "snapshots": [
       {
         "commit": "7022e71faeffd0137edd29faeede54f428b447cd",
@@ -3154,6 +3154,1320 @@
           {
             "path": "tools/CustomModel/catalog/pelica-pc.json",
             "sha": "93c22dd6de4aaee03cf29d1703cf3658d6033f5f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/source-identities.json",
+            "sha": "78a82d19d87bb5bb3184dd858c8784a632c8276a"
+          }
+        ]
+      },
+      {
+        "commit": "73e3ca062684483dcfb56d2ed80331688351fbc5",
+        "date": "2026-12-16T11:33:02Z",
+        "files": [
+          {
+            "path": "tools/CustomModel/catalog/chr_0002_endminm.json",
+            "sha": "6ec7d904818769586bd6df7659ce86444c221033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0005_chen.json",
+            "sha": "47d81450edd6f5aebee628847045433d35039433"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0006_wolfgd.json",
+            "sha": "045ccd69c99eef7cdbf872647c75ac36280f2ea2"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0007_ikut.json",
+            "sha": "aca66e065db96a87633811d705e3c80fe251e2ec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0009_azrila.json",
+            "sha": "ee6aa98d803dc38f30d298889389f15a50b0c970"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0011_seraph.json",
+            "sha": "adfff561d6f0d5616a45789b83d2710971f49217"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0012_avywen.json",
+            "sha": "49d0e743bedd72aa2b3c8e6843e38a79bd846d04"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0013_aglina.json",
+            "sha": "7dbd6c85609ab3232978c3f5edd78ef4f69e88ba"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0014_aurora.json",
+            "sha": "8ae92d2b0f955a7d7f130f102551f1df9f6df5ff"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0015_lifeng.json",
+            "sha": "25ae10888e191606a07cf823ecc35b94117a90fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0016_laevat.json",
+            "sha": "78176dda9b76cc9eb352bf3ae53dc918cf49eaaa"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0017_yvonne.json",
+            "sha": "774b3ec07da2523b18528172be7963e1c6279f08"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0018_dapan.json",
+            "sha": "0c21bd5e4a1fb1ed21ce9db9b7bbfeda380dd1c3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0019_karin.json",
+            "sha": "636e3548ba9d409af85f7d62e22c38d6a8c0adb1"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0020_meurs.json",
+            "sha": "4895e4aac62ef0bfb974ff86e8754b2076277fcf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0021_whiten.json",
+            "sha": "3cb3ffea6ec454782e0bddf10f4acca2fb05c80d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0022_bounda.json",
+            "sha": "f4983b0c23e0e9d7426d828667d3cc46d7ec072d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0023_antal.json",
+            "sha": "50f3ad6596e1ae40732b9a8d289992bdd0dab7fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0024_deepfin.json",
+            "sha": "0bf74964f6337446540bd2245d4e7fab3686c200"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0025_ardelia.json",
+            "sha": "327ff3b76a2131ed28ae0a3f721d99a43d6716c8"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0026_lastrite.json",
+            "sha": "6f66c4eea51d32b96fc1918a372fb0a8cf322f98"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0027_tangtang.json",
+            "sha": "e229b67b397146cab6bb499ead2bb532802a96b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0028_wulfa.json",
+            "sha": "d3d69d8b3fbe72113f9ef110a70b314806ab4f15"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0029_pograni.json",
+            "sha": "08bd8fc5d03f8c48f4ec1d4ea2b19c162ed152a3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0030_zhuangfy.json",
+            "sha": "3ba4f71e62750758cfc0a00dded30dde17c06242"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0031_mifu.json",
+            "sha": "e54656948dd6cf483a1d414627dec774c46ecbec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0032_lizhiyan.json",
+            "sha": "b9a2b9f9146d726bef55880af5b322f74c6dc89e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0033_camille.json",
+            "sha": "d86bb74a208a506d5487af3d57aab2ef0a6d4977"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0034_typhoea.json",
+            "sha": "56ca0e24f45b08f67d2fcf61c18943f6afe471bf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0035_liino.json",
+            "sha": "7c9139a26d8bf7e751aacb5c3b28072f96ec4e4e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0036_jsspsi.json",
+            "sha": "1e8ba6b9916707b4f392516ed293b110a096047b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0037_minghe.json",
+            "sha": "6a7f73fff379b792b71f2023275279bce4f01656"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0038_purrche.json",
+            "sha": "3e63966551b0b39f3233210a99398f3daa6c5951"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0039_mimino.json",
+            "sha": "2efc3e57151b29eec6776394533bb480d24333ce"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0040_sweetpie.json",
+            "sha": "104692c0347c22ab054244f8451e91576bf6210c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/coverage.json",
+            "sha": "7861cf72fcc61becdcc225b858ecf097fe813908"
+          },
+          {
+            "path": "tools/CustomModel/catalog/endminf-pc.json",
+            "sha": "b5406be761d5c4df62a082f139fd6bbdc60867ed"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/native-vb-region-identities.json",
+            "sha": "15fce6d6d5361f934d27acc9e44a46230b9f6384"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/verified-legacy-aliases.json",
+            "sha": "1dce55e5da450c3010525f7adce6108399af7d96"
+          },
+          {
+            "path": "tools/CustomModel/catalog/material-attributes.json",
+            "sha": "9069f0b9fa45a0f6ce893f43ca59029ae6234c2a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/pelica-pc.json",
+            "sha": "93c22dd6de4aaee03cf29d1703cf3658d6033f5f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/source-identities.json",
+            "sha": "78a82d19d87bb5bb3184dd858c8784a632c8276a"
+          }
+        ]
+      },
+      {
+        "commit": "d31243cdabeae890f4066f90c6d91872179323cc",
+        "date": "2026-12-16T11:50:59Z",
+        "files": [
+          {
+            "path": "tools/CustomModel/catalog/chr_0002_endminm.json",
+            "sha": "66ca148bdbcbbf828450806656e6ae3190debd91"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0005_chen.json",
+            "sha": "2bbfa743fa29813188c9890a6bb69bdd85773f78"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0006_wolfgd.json",
+            "sha": "69ea24f1f32fc5f8842033ea0b8a20639cb39b6a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0007_ikut.json",
+            "sha": "47ab9c7f3b8c728373e68015787c6760c38b70f6"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0009_azrila.json",
+            "sha": "ebb350d33064ef14cbe671929afc8c8d1b76d004"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0011_seraph.json",
+            "sha": "73731b126c4e773ff62bc7ca77b9aa065b77e334"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0012_avywen.json",
+            "sha": "2748366a81e167f6d4229c62a6cccfae860b57f4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0013_aglina.json",
+            "sha": "098a6a44413c5d78b5c1e38a1bafc6edca2f1da4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0014_aurora.json",
+            "sha": "490386eba2f5a002d0f3871cc962cae032a102a8"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0015_lifeng.json",
+            "sha": "572b86eb16b28ea71b404b16485d439e3dc98b98"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0016_laevat.json",
+            "sha": "c375d7dd0d271c1ab6777ad024f74092bcce45c7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0017_yvonne.json",
+            "sha": "41e627d3b806dacd9236ad8719d39bf0d0ac766a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0018_dapan.json",
+            "sha": "ac1676561825120aef6af770578cef511bfa152e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0019_karin.json",
+            "sha": "72b4cde0a71ca8cb9853135531c8839b4f7955ec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0020_meurs.json",
+            "sha": "63f824224e7dd4a24de4a8d435b229200bd5d9bb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0021_whiten.json",
+            "sha": "fb5b8109d857b3d91a85d38ba8d651415589face"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0022_bounda.json",
+            "sha": "3243ea72093d0ef1583e6cd4fb93e28fca2e65ed"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0023_antal.json",
+            "sha": "1e0f8f8f2c260f160160e031bf36d17933bf89bd"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0024_deepfin.json",
+            "sha": "59b87e89898d73c3759eaac191a0b3e358178f84"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0025_ardelia.json",
+            "sha": "c8e89ebf395fc1633ccadb7b68ccbfd0f25778d5"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0026_lastrite.json",
+            "sha": "d78e1ddce1c2d4dea12fec7613b70addd3801ec3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0027_tangtang.json",
+            "sha": "b9f1e04aa1b7ee36ad7b2519c6a99a3f43abc416"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0028_wulfa.json",
+            "sha": "20adb6de62924fc13ee2d58dda2717cc459dccb3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0029_pograni.json",
+            "sha": "6b2c4cfcca899af6fcbff29fac5e6b33dca9fa87"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0030_zhuangfy.json",
+            "sha": "971122bc777199190cb5ecf0f5e0c8096c5624f5"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0031_mifu.json",
+            "sha": "297e43f4351d0023b2dfc9f02a14e3fa6ec36802"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0032_lizhiyan.json",
+            "sha": "c5f4d0579596f423b7b45b3376e5f9050a2466cb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0033_camille.json",
+            "sha": "6a202a9f4c8b52f9bed4824abf3e33d0a70ecca8"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0034_typhoea.json",
+            "sha": "e9727a8c967e10ae604a0cd77629fdecca26c795"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0035_liino.json",
+            "sha": "323307618811a58587002c549df6a7004f279069"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0036_jsspsi.json",
+            "sha": "08fec5a7dfe87620534d001aadabf5888bfd012b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0037_minghe.json",
+            "sha": "765e45dbd784b88a5f434085426a557d420f1772"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0038_purrche.json",
+            "sha": "4bcfc265778be53309db6cfd8477e5679a5a4534"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0039_mimino.json",
+            "sha": "c6df7142471b5b716367d74d8c4638099fc431b0"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0040_sweetpie.json",
+            "sha": "41d752c2c77f8d369907073197d1c4e0b29bde15"
+          },
+          {
+            "path": "tools/CustomModel/catalog/coverage.json",
+            "sha": "326b57022c191596e38c06723d42deeae15491e5"
+          },
+          {
+            "path": "tools/CustomModel/catalog/endminf-pc.json",
+            "sha": "b6f6123c27c99961c242a1c952084973d1cf8c7d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/native-vb-region-identities.json",
+            "sha": "15fce6d6d5361f934d27acc9e44a46230b9f6384"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/verified-legacy-aliases.json",
+            "sha": "1dce55e5da450c3010525f7adce6108399af7d96"
+          },
+          {
+            "path": "tools/CustomModel/catalog/material-attributes.json",
+            "sha": "9069f0b9fa45a0f6ce893f43ca59029ae6234c2a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/pelica-pc.json",
+            "sha": "fa5a01d3532677aa22dc262c7890e0cf8b912c75"
+          },
+          {
+            "path": "tools/CustomModel/catalog/source-identities.json",
+            "sha": "78a82d19d87bb5bb3184dd858c8784a632c8276a"
+          }
+        ]
+      },
+      {
+        "commit": "857330d3954e2f3a63ef9541cf3c118fbadf0ad3",
+        "date": "2026-12-16T12:01:28Z",
+        "files": [
+          {
+            "path": "tools/CustomModel/catalog/chr_0002_endminm.json",
+            "sha": "6ec7d904818769586bd6df7659ce86444c221033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0005_chen.json",
+            "sha": "47d81450edd6f5aebee628847045433d35039433"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0006_wolfgd.json",
+            "sha": "045ccd69c99eef7cdbf872647c75ac36280f2ea2"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0007_ikut.json",
+            "sha": "aca66e065db96a87633811d705e3c80fe251e2ec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0009_azrila.json",
+            "sha": "ee6aa98d803dc38f30d298889389f15a50b0c970"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0011_seraph.json",
+            "sha": "adfff561d6f0d5616a45789b83d2710971f49217"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0012_avywen.json",
+            "sha": "49d0e743bedd72aa2b3c8e6843e38a79bd846d04"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0013_aglina.json",
+            "sha": "7dbd6c85609ab3232978c3f5edd78ef4f69e88ba"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0014_aurora.json",
+            "sha": "8ae92d2b0f955a7d7f130f102551f1df9f6df5ff"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0015_lifeng.json",
+            "sha": "25ae10888e191606a07cf823ecc35b94117a90fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0016_laevat.json",
+            "sha": "78176dda9b76cc9eb352bf3ae53dc918cf49eaaa"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0017_yvonne.json",
+            "sha": "774b3ec07da2523b18528172be7963e1c6279f08"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0018_dapan.json",
+            "sha": "0c21bd5e4a1fb1ed21ce9db9b7bbfeda380dd1c3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0019_karin.json",
+            "sha": "636e3548ba9d409af85f7d62e22c38d6a8c0adb1"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0020_meurs.json",
+            "sha": "4895e4aac62ef0bfb974ff86e8754b2076277fcf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0021_whiten.json",
+            "sha": "3cb3ffea6ec454782e0bddf10f4acca2fb05c80d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0022_bounda.json",
+            "sha": "f4983b0c23e0e9d7426d828667d3cc46d7ec072d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0023_antal.json",
+            "sha": "50f3ad6596e1ae40732b9a8d289992bdd0dab7fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0024_deepfin.json",
+            "sha": "0bf74964f6337446540bd2245d4e7fab3686c200"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0025_ardelia.json",
+            "sha": "327ff3b76a2131ed28ae0a3f721d99a43d6716c8"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0026_lastrite.json",
+            "sha": "6f66c4eea51d32b96fc1918a372fb0a8cf322f98"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0027_tangtang.json",
+            "sha": "e229b67b397146cab6bb499ead2bb532802a96b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0028_wulfa.json",
+            "sha": "d3d69d8b3fbe72113f9ef110a70b314806ab4f15"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0029_pograni.json",
+            "sha": "08bd8fc5d03f8c48f4ec1d4ea2b19c162ed152a3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0030_zhuangfy.json",
+            "sha": "3ba4f71e62750758cfc0a00dded30dde17c06242"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0031_mifu.json",
+            "sha": "e54656948dd6cf483a1d414627dec774c46ecbec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0032_lizhiyan.json",
+            "sha": "b9a2b9f9146d726bef55880af5b322f74c6dc89e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0033_camille.json",
+            "sha": "d86bb74a208a506d5487af3d57aab2ef0a6d4977"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0034_typhoea.json",
+            "sha": "56ca0e24f45b08f67d2fcf61c18943f6afe471bf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0035_liino.json",
+            "sha": "7c9139a26d8bf7e751aacb5c3b28072f96ec4e4e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0036_jsspsi.json",
+            "sha": "1e8ba6b9916707b4f392516ed293b110a096047b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0037_minghe.json",
+            "sha": "6a7f73fff379b792b71f2023275279bce4f01656"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0038_purrche.json",
+            "sha": "3e63966551b0b39f3233210a99398f3daa6c5951"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0039_mimino.json",
+            "sha": "26e855fc3951596aceb32b30637c18136dd2e06f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0040_sweetpie.json",
+            "sha": "104692c0347c22ab054244f8451e91576bf6210c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/coverage.json",
+            "sha": "7861cf72fcc61becdcc225b858ecf097fe813908"
+          },
+          {
+            "path": "tools/CustomModel/catalog/endminf-pc.json",
+            "sha": "b5406be761d5c4df62a082f139fd6bbdc60867ed"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/native-vb-region-identities.json",
+            "sha": "15fce6d6d5361f934d27acc9e44a46230b9f6384"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/verified-legacy-aliases.json",
+            "sha": "1dce55e5da450c3010525f7adce6108399af7d96"
+          },
+          {
+            "path": "tools/CustomModel/catalog/material-attributes.json",
+            "sha": "9069f0b9fa45a0f6ce893f43ca59029ae6234c2a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/pelica-pc.json",
+            "sha": "93c22dd6de4aaee03cf29d1703cf3658d6033f5f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0002_endminm.json",
+            "sha": "b7d5cb81742e9fcddfb5a371aa33fdad8f8f582e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0003_endminf.json",
+            "sha": "2b8998214b38a7040631c4c01483edb315f71332"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0004_pelica.json",
+            "sha": "5ffadec15e6c1729f637c362b612811a9e08882a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0005_chen.json",
+            "sha": "b359f4079294881a15066880d376f71e0422929d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0006_wolfgd.json",
+            "sha": "9a9f8b2a25401fce73b2af39ee9cb5ac42d409cc"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0007_ikut.json",
+            "sha": "de2e128b801b6ee9274fe08e22c381cfc60152fd"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0009_azrila.json",
+            "sha": "99375324c3ab49503c16f76f2d529eaf771c9786"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0011_seraph.json",
+            "sha": "57e9a143ceefe22d98b822550a4dbc441e55adf5"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0012_avywen.json",
+            "sha": "07cb0cf9e2cba8dad88872bb6457532bc7393de4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0013_aglina.json",
+            "sha": "dc94e42a752080464796d7f64e7bc56054dcf00e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0014_aurora.json",
+            "sha": "8c897025e978fef62e943b4bf86c6c854917e573"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0015_lifeng.json",
+            "sha": "c5b10f03f6928c0c93a59b491da69ebba0f77153"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0016_laevat.json",
+            "sha": "5a6e45d8de5afccc1f1415205aef41bd5d5cf2a7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0017_yvonne.json",
+            "sha": "af1ef0c6f7fe61d1ca04e1e040180413b3774b3a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0018_dapan.json",
+            "sha": "2bb6b0c319df659a130ff83d656e5d88a3bba04f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0019_karin.json",
+            "sha": "49e352dd57c25ba5dee5d2d81bc586e83420f790"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0020_meurs.json",
+            "sha": "76a37feea44af082e27d4be3f275f3bbc823da81"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0021_whiten.json",
+            "sha": "aba0294b2b315db6a7faed72cabc14da7d6f7033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0022_bounda.json",
+            "sha": "acb408bbf12ffa4d7a9c2c6347e68bcf8c0eb480"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0023_antal.json",
+            "sha": "98ac924b7c52a67ff6f35f0417272ec2bec92c02"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0024_deepfin.json",
+            "sha": "7a1220cdd2c1161cbafe1b3a0d1013a00179438b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0025_ardelia.json",
+            "sha": "73e5eb1fd16fc485ced0667053a7abed40354797"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0026_lastrite.json",
+            "sha": "19192970da2d2bcf4193812343ddfb1ba4e9e461"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0027_tangtang.json",
+            "sha": "60aaf37dd3cdd0e0811e6cdf2851a2ff0c087b3f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0028_wulfa.json",
+            "sha": "8fb50e5a8d9af0ddbfd38b0d73f7a13a70a3d9b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0029_pograni.json",
+            "sha": "8abddb792c014a045a8ee92408131462b19a4814"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0030_zhuangfy.json",
+            "sha": "3bbf68e33d072e1f2fc61662588abccae8f60ade"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0031_mifu.json",
+            "sha": "add00f52d39bb8a33e0e26dd4816b25740c90164"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0032_lizhiyan.json",
+            "sha": "dba7b4aa8ef97650a958f1f972b98fea785e88fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0033_camille.json",
+            "sha": "e9c6e91862ea9c6916dcf1bba2e3d2f19e7b1268"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0034_typhoea.json",
+            "sha": "e7a4d27b05ed4a3fe6025a325447fdc78462ece4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0035_liino.json",
+            "sha": "5309e4f9995a261db8afb26cc6463b567988462f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0036_jsspsi.json",
+            "sha": "08b390546206cad729389975cce70b5c96305272"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0037_minghe.json",
+            "sha": "6715286e43235a0809bfde69193167106cc5a966"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0038_purrche.json",
+            "sha": "b8f47405ac09b673ba7172b0737afb3e1e60138c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0039_mimino.json",
+            "sha": "dd657c371bfb78a0bf5d37ad93875f5ed2bc6cfe"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0040_sweetpie.json",
+            "sha": "7be8b760607ca9340b2e5a93844cd8ae544b987f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/source-identities.json",
+            "sha": "78a82d19d87bb5bb3184dd858c8784a632c8276a"
+          }
+        ]
+      },
+      {
+        "commit": "086a3461d88a87bd47794e93ff3284875858f8b8",
+        "date": "2026-12-16T12:08:25Z",
+        "files": [
+          {
+            "path": "tools/CustomModel/catalog/chr_0002_endminm.json",
+            "sha": "6ec7d904818769586bd6df7659ce86444c221033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0005_chen.json",
+            "sha": "47d81450edd6f5aebee628847045433d35039433"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0006_wolfgd.json",
+            "sha": "045ccd69c99eef7cdbf872647c75ac36280f2ea2"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0007_ikut.json",
+            "sha": "aca66e065db96a87633811d705e3c80fe251e2ec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0009_azrila.json",
+            "sha": "ee6aa98d803dc38f30d298889389f15a50b0c970"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0011_seraph.json",
+            "sha": "adfff561d6f0d5616a45789b83d2710971f49217"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0012_avywen.json",
+            "sha": "49d0e743bedd72aa2b3c8e6843e38a79bd846d04"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0013_aglina.json",
+            "sha": "7dbd6c85609ab3232978c3f5edd78ef4f69e88ba"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0014_aurora.json",
+            "sha": "8ae92d2b0f955a7d7f130f102551f1df9f6df5ff"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0015_lifeng.json",
+            "sha": "f951f8fb8a83f9823321f148847bcb092a2d1c40"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0016_laevat.json",
+            "sha": "78176dda9b76cc9eb352bf3ae53dc918cf49eaaa"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0017_yvonne.json",
+            "sha": "774b3ec07da2523b18528172be7963e1c6279f08"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0018_dapan.json",
+            "sha": "0c21bd5e4a1fb1ed21ce9db9b7bbfeda380dd1c3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0019_karin.json",
+            "sha": "636e3548ba9d409af85f7d62e22c38d6a8c0adb1"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0020_meurs.json",
+            "sha": "4895e4aac62ef0bfb974ff86e8754b2076277fcf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0021_whiten.json",
+            "sha": "3cb3ffea6ec454782e0bddf10f4acca2fb05c80d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0022_bounda.json",
+            "sha": "f4983b0c23e0e9d7426d828667d3cc46d7ec072d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0023_antal.json",
+            "sha": "50f3ad6596e1ae40732b9a8d289992bdd0dab7fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0024_deepfin.json",
+            "sha": "0bf74964f6337446540bd2245d4e7fab3686c200"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0025_ardelia.json",
+            "sha": "327ff3b76a2131ed28ae0a3f721d99a43d6716c8"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0026_lastrite.json",
+            "sha": "0ca2c9eb725164e390a5546b3b54f88fd22f2e66"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0027_tangtang.json",
+            "sha": "e229b67b397146cab6bb499ead2bb532802a96b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0028_wulfa.json",
+            "sha": "d3d69d8b3fbe72113f9ef110a70b314806ab4f15"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0029_pograni.json",
+            "sha": "08bd8fc5d03f8c48f4ec1d4ea2b19c162ed152a3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0030_zhuangfy.json",
+            "sha": "3ba4f71e62750758cfc0a00dded30dde17c06242"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0031_mifu.json",
+            "sha": "e54656948dd6cf483a1d414627dec774c46ecbec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0032_lizhiyan.json",
+            "sha": "b9a2b9f9146d726bef55880af5b322f74c6dc89e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0033_camille.json",
+            "sha": "d86bb74a208a506d5487af3d57aab2ef0a6d4977"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0034_typhoea.json",
+            "sha": "56ca0e24f45b08f67d2fcf61c18943f6afe471bf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0035_liino.json",
+            "sha": "7c9139a26d8bf7e751aacb5c3b28072f96ec4e4e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0036_jsspsi.json",
+            "sha": "1e8ba6b9916707b4f392516ed293b110a096047b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0037_minghe.json",
+            "sha": "6a7f73fff379b792b71f2023275279bce4f01656"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0038_purrche.json",
+            "sha": "3e63966551b0b39f3233210a99398f3daa6c5951"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0039_mimino.json",
+            "sha": "26e855fc3951596aceb32b30637c18136dd2e06f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0040_sweetpie.json",
+            "sha": "104692c0347c22ab054244f8451e91576bf6210c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/coverage.json",
+            "sha": "d2c2ac9c06547e7c076113b3267f63e69083e9fc"
+          },
+          {
+            "path": "tools/CustomModel/catalog/endminf-pc.json",
+            "sha": "b5406be761d5c4df62a082f139fd6bbdc60867ed"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/native-vb-region-identities.json",
+            "sha": "15fce6d6d5361f934d27acc9e44a46230b9f6384"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/verified-legacy-aliases.json",
+            "sha": "1dce55e5da450c3010525f7adce6108399af7d96"
+          },
+          {
+            "path": "tools/CustomModel/catalog/material-attributes.json",
+            "sha": "9069f0b9fa45a0f6ce893f43ca59029ae6234c2a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/pelica-pc.json",
+            "sha": "93c22dd6de4aaee03cf29d1703cf3658d6033f5f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0002_endminm.json",
+            "sha": "b7d5cb81742e9fcddfb5a371aa33fdad8f8f582e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0003_endminf.json",
+            "sha": "2b8998214b38a7040631c4c01483edb315f71332"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0004_pelica.json",
+            "sha": "5ffadec15e6c1729f637c362b612811a9e08882a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0005_chen.json",
+            "sha": "b359f4079294881a15066880d376f71e0422929d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0006_wolfgd.json",
+            "sha": "9a9f8b2a25401fce73b2af39ee9cb5ac42d409cc"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0007_ikut.json",
+            "sha": "de2e128b801b6ee9274fe08e22c381cfc60152fd"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0009_azrila.json",
+            "sha": "99375324c3ab49503c16f76f2d529eaf771c9786"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0011_seraph.json",
+            "sha": "57e9a143ceefe22d98b822550a4dbc441e55adf5"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0012_avywen.json",
+            "sha": "07cb0cf9e2cba8dad88872bb6457532bc7393de4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0013_aglina.json",
+            "sha": "dc94e42a752080464796d7f64e7bc56054dcf00e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0014_aurora.json",
+            "sha": "8c897025e978fef62e943b4bf86c6c854917e573"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0015_lifeng.json",
+            "sha": "95ae2de1d210d36e6741378630b30721eed0fce4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0016_laevat.json",
+            "sha": "5a6e45d8de5afccc1f1415205aef41bd5d5cf2a7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0017_yvonne.json",
+            "sha": "af1ef0c6f7fe61d1ca04e1e040180413b3774b3a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0018_dapan.json",
+            "sha": "2bb6b0c319df659a130ff83d656e5d88a3bba04f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0019_karin.json",
+            "sha": "49e352dd57c25ba5dee5d2d81bc586e83420f790"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0020_meurs.json",
+            "sha": "76a37feea44af082e27d4be3f275f3bbc823da81"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0021_whiten.json",
+            "sha": "aba0294b2b315db6a7faed72cabc14da7d6f7033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0022_bounda.json",
+            "sha": "acb408bbf12ffa4d7a9c2c6347e68bcf8c0eb480"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0023_antal.json",
+            "sha": "98ac924b7c52a67ff6f35f0417272ec2bec92c02"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0024_deepfin.json",
+            "sha": "7a1220cdd2c1161cbafe1b3a0d1013a00179438b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0025_ardelia.json",
+            "sha": "73e5eb1fd16fc485ced0667053a7abed40354797"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0026_lastrite.json",
+            "sha": "ee49b0874a65721a746326801e63bbf7180aad09"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0027_tangtang.json",
+            "sha": "60aaf37dd3cdd0e0811e6cdf2851a2ff0c087b3f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0028_wulfa.json",
+            "sha": "8fb50e5a8d9af0ddbfd38b0d73f7a13a70a3d9b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0029_pograni.json",
+            "sha": "8abddb792c014a045a8ee92408131462b19a4814"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0030_zhuangfy.json",
+            "sha": "3bbf68e33d072e1f2fc61662588abccae8f60ade"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0031_mifu.json",
+            "sha": "add00f52d39bb8a33e0e26dd4816b25740c90164"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0032_lizhiyan.json",
+            "sha": "dba7b4aa8ef97650a958f1f972b98fea785e88fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0033_camille.json",
+            "sha": "e9c6e91862ea9c6916dcf1bba2e3d2f19e7b1268"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0034_typhoea.json",
+            "sha": "e7a4d27b05ed4a3fe6025a325447fdc78462ece4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0035_liino.json",
+            "sha": "5309e4f9995a261db8afb26cc6463b567988462f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0036_jsspsi.json",
+            "sha": "08b390546206cad729389975cce70b5c96305272"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0037_minghe.json",
+            "sha": "6715286e43235a0809bfde69193167106cc5a966"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0038_purrche.json",
+            "sha": "b8f47405ac09b673ba7172b0737afb3e1e60138c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0039_mimino.json",
+            "sha": "dd657c371bfb78a0bf5d37ad93875f5ed2bc6cfe"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0040_sweetpie.json",
+            "sha": "7be8b760607ca9340b2e5a93844cd8ae544b987f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/source-identities.json",
+            "sha": "78a82d19d87bb5bb3184dd858c8784a632c8276a"
+          }
+        ]
+      },
+      {
+        "commit": "6dd0b729416cc009dca93da2bf9eef41d30d8959",
+        "date": "2026-12-17T12:46:22Z",
+        "files": [
+          {
+            "path": "tools/CustomModel/catalog/chr_0002_endminm.json",
+            "sha": "6ec7d904818769586bd6df7659ce86444c221033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0005_chen.json",
+            "sha": "47d81450edd6f5aebee628847045433d35039433"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0006_wolfgd.json",
+            "sha": "045ccd69c99eef7cdbf872647c75ac36280f2ea2"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0007_ikut.json",
+            "sha": "aca66e065db96a87633811d705e3c80fe251e2ec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0009_azrila.json",
+            "sha": "ee6aa98d803dc38f30d298889389f15a50b0c970"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0011_seraph.json",
+            "sha": "adfff561d6f0d5616a45789b83d2710971f49217"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0012_avywen.json",
+            "sha": "49d0e743bedd72aa2b3c8e6843e38a79bd846d04"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0013_aglina.json",
+            "sha": "7dbd6c85609ab3232978c3f5edd78ef4f69e88ba"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0014_aurora.json",
+            "sha": "8ae92d2b0f955a7d7f130f102551f1df9f6df5ff"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0015_lifeng.json",
+            "sha": "f951f8fb8a83f9823321f148847bcb092a2d1c40"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0016_laevat.json",
+            "sha": "78176dda9b76cc9eb352bf3ae53dc918cf49eaaa"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0017_yvonne.json",
+            "sha": "774b3ec07da2523b18528172be7963e1c6279f08"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0018_dapan.json",
+            "sha": "0c21bd5e4a1fb1ed21ce9db9b7bbfeda380dd1c3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0019_karin.json",
+            "sha": "636e3548ba9d409af85f7d62e22c38d6a8c0adb1"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0020_meurs.json",
+            "sha": "4895e4aac62ef0bfb974ff86e8754b2076277fcf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0021_whiten.json",
+            "sha": "3cb3ffea6ec454782e0bddf10f4acca2fb05c80d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0022_bounda.json",
+            "sha": "f4983b0c23e0e9d7426d828667d3cc46d7ec072d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0023_antal.json",
+            "sha": "50f3ad6596e1ae40732b9a8d289992bdd0dab7fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0024_deepfin.json",
+            "sha": "0bf74964f6337446540bd2245d4e7fab3686c200"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0025_ardelia.json",
+            "sha": "327ff3b76a2131ed28ae0a3f721d99a43d6716c8"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0026_lastrite.json",
+            "sha": "0ca2c9eb725164e390a5546b3b54f88fd22f2e66"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0027_tangtang.json",
+            "sha": "e229b67b397146cab6bb499ead2bb532802a96b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0028_wulfa.json",
+            "sha": "d3d69d8b3fbe72113f9ef110a70b314806ab4f15"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0029_pograni.json",
+            "sha": "08bd8fc5d03f8c48f4ec1d4ea2b19c162ed152a3"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0030_zhuangfy.json",
+            "sha": "3ba4f71e62750758cfc0a00dded30dde17c06242"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0031_mifu.json",
+            "sha": "e54656948dd6cf483a1d414627dec774c46ecbec"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0032_lizhiyan.json",
+            "sha": "b9a2b9f9146d726bef55880af5b322f74c6dc89e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0033_camille.json",
+            "sha": "d86bb74a208a506d5487af3d57aab2ef0a6d4977"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0034_typhoea.json",
+            "sha": "56ca0e24f45b08f67d2fcf61c18943f6afe471bf"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0035_liino.json",
+            "sha": "7c9139a26d8bf7e751aacb5c3b28072f96ec4e4e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0036_jsspsi.json",
+            "sha": "1e8ba6b9916707b4f392516ed293b110a096047b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0037_minghe.json",
+            "sha": "6a7f73fff379b792b71f2023275279bce4f01656"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0038_purrche.json",
+            "sha": "3e63966551b0b39f3233210a99398f3daa6c5951"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0039_mimino.json",
+            "sha": "26e855fc3951596aceb32b30637c18136dd2e06f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/chr_0040_sweetpie.json",
+            "sha": "104692c0347c22ab054244f8451e91576bf6210c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/coverage.json",
+            "sha": "d2c2ac9c06547e7c076113b3267f63e69083e9fc"
+          },
+          {
+            "path": "tools/CustomModel/catalog/endminf-pc.json",
+            "sha": "b5406be761d5c4df62a082f139fd6bbdc60867ed"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/native-vb-region-identities.json",
+            "sha": "15fce6d6d5361f934d27acc9e44a46230b9f6384"
+          },
+          {
+            "path": "tools/CustomModel/catalog/identities/verified-legacy-aliases.json",
+            "sha": "1dce55e5da450c3010525f7adce6108399af7d96"
+          },
+          {
+            "path": "tools/CustomModel/catalog/material-attributes.json",
+            "sha": "9069f0b9fa45a0f6ce893f43ca59029ae6234c2a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/pelica-pc.json",
+            "sha": "93c22dd6de4aaee03cf29d1703cf3658d6033f5f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0002_endminm.json",
+            "sha": "b7d5cb81742e9fcddfb5a371aa33fdad8f8f582e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0003_endminf.json",
+            "sha": "2b8998214b38a7040631c4c01483edb315f71332"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0004_pelica.json",
+            "sha": "5ffadec15e6c1729f637c362b612811a9e08882a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0005_chen.json",
+            "sha": "b359f4079294881a15066880d376f71e0422929d"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0006_wolfgd.json",
+            "sha": "9a9f8b2a25401fce73b2af39ee9cb5ac42d409cc"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0007_ikut.json",
+            "sha": "de2e128b801b6ee9274fe08e22c381cfc60152fd"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0009_azrila.json",
+            "sha": "99375324c3ab49503c16f76f2d529eaf771c9786"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0011_seraph.json",
+            "sha": "57e9a143ceefe22d98b822550a4dbc441e55adf5"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0012_avywen.json",
+            "sha": "07cb0cf9e2cba8dad88872bb6457532bc7393de4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0013_aglina.json",
+            "sha": "dc94e42a752080464796d7f64e7bc56054dcf00e"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0014_aurora.json",
+            "sha": "8c897025e978fef62e943b4bf86c6c854917e573"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0015_lifeng.json",
+            "sha": "95ae2de1d210d36e6741378630b30721eed0fce4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0016_laevat.json",
+            "sha": "5a6e45d8de5afccc1f1415205aef41bd5d5cf2a7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0017_yvonne.json",
+            "sha": "af1ef0c6f7fe61d1ca04e1e040180413b3774b3a"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0018_dapan.json",
+            "sha": "2bb6b0c319df659a130ff83d656e5d88a3bba04f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0019_karin.json",
+            "sha": "49e352dd57c25ba5dee5d2d81bc586e83420f790"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0020_meurs.json",
+            "sha": "76a37feea44af082e27d4be3f275f3bbc823da81"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0021_whiten.json",
+            "sha": "aba0294b2b315db6a7faed72cabc14da7d6f7033"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0022_bounda.json",
+            "sha": "acb408bbf12ffa4d7a9c2c6347e68bcf8c0eb480"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0023_antal.json",
+            "sha": "98ac924b7c52a67ff6f35f0417272ec2bec92c02"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0024_deepfin.json",
+            "sha": "7a1220cdd2c1161cbafe1b3a0d1013a00179438b"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0025_ardelia.json",
+            "sha": "73e5eb1fd16fc485ced0667053a7abed40354797"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0026_lastrite.json",
+            "sha": "ee49b0874a65721a746326801e63bbf7180aad09"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0027_tangtang.json",
+            "sha": "60aaf37dd3cdd0e0811e6cdf2851a2ff0c087b3f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0028_wulfa.json",
+            "sha": "8fb50e5a8d9af0ddbfd38b0d73f7a13a70a3d9b7"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0029_pograni.json",
+            "sha": "8abddb792c014a045a8ee92408131462b19a4814"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0030_zhuangfy.json",
+            "sha": "3bbf68e33d072e1f2fc61662588abccae8f60ade"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0031_mifu.json",
+            "sha": "add00f52d39bb8a33e0e26dd4816b25740c90164"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0032_lizhiyan.json",
+            "sha": "dba7b4aa8ef97650a958f1f972b98fea785e88fb"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0033_camille.json",
+            "sha": "e9c6e91862ea9c6916dcf1bba2e3d2f19e7b1268"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0034_typhoea.json",
+            "sha": "e7a4d27b05ed4a3fe6025a325447fdc78462ece4"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0035_liino.json",
+            "sha": "5309e4f9995a261db8afb26cc6463b567988462f"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0036_jsspsi.json",
+            "sha": "08b390546206cad729389975cce70b5c96305272"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0037_minghe.json",
+            "sha": "6715286e43235a0809bfde69193167106cc5a966"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0038_purrche.json",
+            "sha": "b8f47405ac09b673ba7172b0737afb3e1e60138c"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0039_mimino.json",
+            "sha": "dd657c371bfb78a0bf5d37ad93875f5ed2bc6cfe"
+          },
+          {
+            "path": "tools/CustomModel/catalog/skeletons/chr_0040_sweetpie.json",
+            "sha": "7be8b760607ca9340b2e5a93844cd8ae544b987f"
           },
           {
             "path": "tools/CustomModel/catalog/source-identities.json",
